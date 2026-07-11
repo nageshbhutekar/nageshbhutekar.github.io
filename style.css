@@ -103,6 +103,11 @@ h1 {
   border-bottom: none;
 }
 
+.section-intro {
+  color: var(--subtext);
+  margin: -12px 0 28px;
+}
+
 h2 {
   font-size: 1.5rem;
   margin: 0 0 28px;
